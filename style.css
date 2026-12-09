@@ -45,3 +45,6 @@ ol.steps li { margin: 6px 0; }
 .note { background: var(--elevated); border-left: 3px solid var(--secondary); padding: 12px 16px; border-radius: 6px; color: var(--muted); }
 footer { border-top: 1px solid var(--border); margin-top: 72px; padding: 24px 0 40px; color: var(--muted); font-size: 13px; }
 footer a { color: var(--muted); }
+.shot { margin: 20px 0 28px; }
+.shot img { width: 100%; max-width: 760px; border-radius: 12px; border: 1px solid var(--border); display: block; }
+.shot figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
