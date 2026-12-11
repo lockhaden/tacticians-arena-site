@@ -17,4 +17,6 @@ Riot verification: when Riot gives a verification string after a production appl
 
 The platform code lives in a separate private repository.
 
+When `style.css` changes, bump the `?v=` number in the three pages so browsers and Cloudflare fetch the new file.
+
 Styling matches the platform UI (`apps/web` in the main repo): same colour tokens, fonts, panels and button shapes. Fonts are self-hosted in `fonts/` (Barlow, Chakra Petch and Geist Mono, all SIL Open Font License) so the site loads nothing from Google.
