@@ -6,10 +6,12 @@ Static product page for the Tacticians Arena tournament platform, served by GitH
 - `privacy.html`: privacy policy
 - `terms.html`: terms of use
 
-- `img/`: product preview screens (sample data, standings computed by the competition engine)
+- `img/`: screens from the working platform (beta test accounts)
 
 Riot checklist covered by the site: what the product does, user-flow previews, links to the privacy policy and terms, Riot's legal notice visible on every page, free for players, no betting, no alternative ranked rating.
 
-Still to do for Riot: serve the site on a domain we own (custom domain on GitHub Pages), and add `riot.txt` at the site root when Riot's product verification asks for it.
+Custom domain: `CNAME` points GitHub Pages at https://tacticiansarena.net. DNS for the domain must point the apex at GitHub Pages (A records 185.199.108.153, .109.153, .110.153, .111.153) and `www` at `lockhaden.github.io`.
+
+Riot verification: when Riot gives a verification string after a production application, put it in a file named `riot.txt` at the repo root (plain text, nothing else) so it is served at https://tacticiansarena.net/riot.txt. Remove it after verification.
 
 The platform code lives in a separate private repository.
