@@ -7,6 +7,7 @@ Static product page for the Tacticians Arena tournament platform, served by GitH
 - `terms.html`: terms of use
 
 - `img/`: screens from the working platform (beta test accounts)
+- `favicon.svg`: the platform logo mark (same file as the app icon)
 
 Riot checklist covered by the site: what the product does, user-flow previews, links to the privacy policy and terms, Riot's legal notice visible on every page, free for players, no betting, no alternative ranked rating.
 
@@ -15,3 +16,5 @@ Custom domain: `CNAME` points GitHub Pages at https://tacticiansarena.net. DNS f
 Riot verification: when Riot gives a verification string after a production application, put it in a file named `riot.txt` at the repo root (plain text, nothing else) so it is served at https://tacticiansarena.net/riot.txt. Remove it after verification.
 
 The platform code lives in a separate private repository.
+
+Styling matches the platform UI (`apps/web` in the main repo): same colour tokens, fonts, panels and button shapes. Fonts are self-hosted in `fonts/` (Barlow, Chakra Petch and Geist Mono, all SIL Open Font License) so the site loads nothing from Google.

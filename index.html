@@ -5,71 +5,96 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tacticians Arena: community TFT and League of Legends tournaments</title>
   <meta name="description" content="Tacticians Arena is a tournament platform for Teamfight Tactics and League of Legends communities. Compete Beyond Ranked.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/chakra-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="./">Tacticians <span>Arena</span></a>
-      <nav><a href="#preview">Preview</a><a href="#how">How it works</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+      <a class="brand" href="./" aria-label="Tacticians Arena home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1.5 29 8v10.5c0 6-5.6 10.4-13 12-7.4-1.6-13-6-13-12V8z" fill="var(--primary)"/><path d="M16 4.6 26.2 9.7v8.8c0 4.6-4.3 8.2-10.2 9.6-5.9-1.4-10.2-5-10.2-9.6V9.7z" fill="var(--surface)"/><path d="m9.5 19.5 6.5-7 6.5 7" fill="none" stroke="var(--primary)" stroke-width="2.6"/><path d="m12.5 23 3.5-3.7 3.5 3.7" fill="none" stroke="var(--foreground)" stroke-width="2"/></svg><span class="brand-name">Tacticians<span> Arena</span></span></a>
+      <nav class="site-nav"><a href="./#preview">Preview</a><a href="./#how">How it works</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
     </div>
   </header>
 
-  <main class="wrap">
+  <main>
     <section class="hero">
-      <div class="eyebrow">Compete Beyond Ranked</div>
-      <h1>Community tournaments for Teamfight Tactics and League of Legends.</h1>
-      <p class="lead">Tacticians Arena lets anyone host and join organized tournaments. Players register, get placed into lobbies, and follow live standings. Organizers run the whole event from one place, without spreadsheets.</p>
-      <div class="status">Closed beta from January 2027 · Free for players · Teamfight Tactics first</div>
-    </section>
-
-    <section>
-      <h2>What the platform does</h2>
-      <div class="grid">
-        <div class="card"><h3>Run community tournaments</h3><p>Organizers publish an event, open check-in, start it and follow every lobby from one page. During the beta, organizer access is given by the Tacticians Arena team.</p></div>
-        <div class="card"><h3>Automatic lobbies</h3><p>Registered players are split into 8-player TFT lobbies for every round.</p></div>
-        <div class="card"><h3>Two competition formats</h3><p>Top 4 cut (direct elimination), or a points format where the organizer sets points per placement, games per stage and cuts.</p></div>
-        <div class="card"><h3>Verified results</h3><p>Players play normal TFT games together. Placements are matched from official Riot Games match data, and organizers can enter or correct a result by hand.</p></div>
-        <div class="card"><h3>Fair standings</h3><p>Transparent tiebreakers: first places, top fours, placement distribution and most recent games.</p></div>
-        <div class="card"><h3>Competition history</h3><p>Players build a record of tournament results. We never show or calculate an alternative to Riot's ranked rating.</p></div>
+      <div class="wrap">
+        <span class="chip" style="align-self:flex-start"><span class="dot"></span>Closed beta from January 2027</span>
+        <h1>Compete<br><span>Beyond Ranked.</span></h1>
+        <p class="lead">Tacticians Arena is a free tournament platform for Teamfight Tactics and League of Legends communities. Players register, get placed into lobbies and follow live standings. Organizers run the whole event from one place, without spreadsheets.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#preview">See the platform</a>
+          <a class="btn btn-secondary" href="mailto:hello@tacticiansarena.net">Ask for early access</a>
+        </div>
       </div>
     </section>
 
-    <section id="preview">
-      <h2>Product preview</h2>
-      <p class="lead">Screens from the working platform (version 0.1.0-alpha.2), using test accounts from our closed beta walk-through.</p>
-      <figure class="shot"><img src="img/tournaments.png" alt="Tournament list with an upcoming TFT Top 4 cut event on EUW1, 16 of 64 players registered" loading="lazy"><figcaption>1. Tournaments: upcoming and live events, with server, format and open spots.</figcaption></figure>
-      <figure class="shot"><img src="img/organizer.png" alt="Organizer view of a tournament: registered players with confirmed Riot IDs, and steps to open check-in and start" loading="lazy"><figcaption>2. Running an event: registered players, each with a confirmed Riot ID, and the steps from check-in to start.</figcaption></figure>
-      <figure class="shot"><img src="img/lobbies.png" alt="Round 1 with two 8-player lobbies, a lobby leader in each, and placements filled in for lobby 1" loading="lazy"><figcaption>3. Lobbies: players are split into 8-player lobbies with a lobby leader who invites the rest. Placements are filled in from Riot match data after the game.</figcaption></figure>
-      <figure class="shot"><img src="img/standings.png" alt="Standings table with placements, first places, top fours and points, with a cut line after 8th" loading="lazy"><figcaption>4. Standings (points format): points per placement, transparent tiebreakers and the cut line for the next stage.</figcaption></figure>
-    </section>
-
-    <section id="how">
-      <h2>How it works</h2>
+    <section class="wrap section" id="how">
+      <div class="section-head">
+        <h2>From sign-up to standings</h2>
+        <p>Players play normal TFT games together. The platform handles lobbies, results and standings.</p>
+      </div>
       <ol class="steps">
-        <li>Create an account and add your Riot ID. To confirm it is yours, switch your in-game profile icon to the one we show you. (Riot Sign-On will replace this step once approved.)</li>
-        <li>Find a tournament and register before it starts.</li>
-        <li>Check in, then join your lobby when the round begins. The lobby leader invites the other seven players to a normal TFT game.</li>
-        <li>Play. Placements are read from Riot match data, or entered and verified by the organizer.</li>
-        <li>Follow live standings until the final lobby decides the winner.</li>
+        <li><span class="n">01</span><h3>Confirm your Riot ID</h3><p>Create an account, add your Riot ID and switch your in-game profile icon to the one we show you. Riot Sign-On will replace this step once approved.</p></li>
+        <li><span class="n">02</span><h3>Register and check in</h3><p>Sign up for a tournament, then check in shortly before it starts.</p></li>
+        <li><span class="n">03</span><h3>Play your lobbies</h3><p>Players are split into 8-player lobbies. The lobby leader invites the other seven to a normal TFT game.</p></li>
+        <li><span class="n">04</span><h3>Follow the standings</h3><p>Placements are read from Riot match data, or entered and verified by the organizer, until the final lobby decides the winner.</p></li>
       </ol>
     </section>
 
-    <section>
-      <h2>How we use Riot Games data</h2>
-      <p class="lead">We use the official Riot Games API for three things: to look up a player's Riot account from their Riot ID (Account API), to confirm the player owns it by reading their current profile icon (TFT Summoner API), and to read the placements of tournament games from match history (TFT Match API). We plan to add Riot Sign-On so players can link their account directly. Our API key stays on our servers and is never sent to browsers. We do not sell this data, we do not calculate any alternative to Riot's ranked rating, and we do not offer betting or gambling of any kind. See the <a href="privacy.html">privacy policy</a>.</p>
+    <section class="wrap section">
+      <div class="section-head"><h2>What the platform does</h2></div>
+      <div class="features">
+        <div class="panel"><h3>Run community tournaments</h3><p>Organizers publish an event, open check-in, start it and follow every lobby from one page. During the beta, organizer access is given by the Tacticians Arena team.</p></div>
+        <div class="panel"><h3>Automatic lobbies</h3><p>Registered players are split into 8-player TFT lobbies for every round, each with a lobby leader.</p></div>
+        <div class="panel"><h3>Two competition formats</h3><p>Top 4 cut (direct elimination), or a points format where the organizer sets points per placement, games per stage and cuts.</p></div>
+        <div class="panel"><h3>Verified results</h3><p>Placements are matched from official Riot Games match data. Organizers can enter or correct a result by hand, and every change is logged.</p></div>
+        <div class="panel"><h3>Fair standings</h3><p>Transparent tiebreakers: first places, top fours, placement distribution and most recent games.</p></div>
+        <div class="panel"><h3>Competition points</h3><p>Points count for one event only. They are not a skill rating, and we never show or calculate an alternative to Riot's ranked rating.</p></div>
+      </div>
     </section>
 
-    <section id="access">
-      <h2>Access and pricing</h2>
-      <p class="lead">Tacticians Arena is free for players. The first tournaments will run with the Tacticians Arena TFT community, starting with a closed beta of 32 to 64 invited players in January 2027. For early access or questions, contact <a href="mailto:hello@tacticiansarena.net">hello@tacticiansarena.net</a>.</p>
+    <section class="wrap section" id="preview">
+      <div class="section-head">
+        <h2>Product preview</h2>
+        <p>Screens from the working platform (version 0.1.0-alpha.2), using test accounts from our closed beta walk-through.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="img/tournaments.png" width="1280" height="900" alt="Tournament list with an upcoming TFT Top 4 cut event on EUW1, 16 of 64 players registered" loading="lazy"><figcaption><span class="n">01</span><span>Tournaments: upcoming and live events, with server, format and open spots.</span></figcaption></figure>
+        <figure class="shot"><img src="img/organizer.png" width="1280" height="1962" alt="Organizer view of a tournament: registered players with confirmed Riot IDs, and steps to open check-in and start" loading="lazy"><figcaption><span class="n">02</span><span>Running an event: registered players, each with a confirmed Riot ID, and the steps from check-in to start.</span></figcaption></figure>
+        <figure class="shot"><img src="img/lobbies.png" width="1280" height="1656" alt="Round 1 with two 8-player lobbies, a lobby leader in each, and placements filled in for lobby 1" loading="lazy"><figcaption><span class="n">03</span><span>Lobbies: players are split into 8-player lobbies with a lobby leader who invites the rest. Placements are filled in from Riot match data after the game.</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="wrap section" id="access">
+      <div class="split">
+        <div class="panel">
+          <h3>How we use Riot Games data</h3>
+          <p>We use the official Riot Games API for three things:</p>
+          <ul>
+            <li>to look up a player's Riot account from their Riot ID (Account API),</li>
+            <li>to confirm the player owns it by reading their current profile icon (TFT Summoner API),</li>
+            <li>to read the placements of tournament games from match history (TFT Match API).</li>
+          </ul>
+          <p>We plan to add Riot Sign-On so players can link their account directly. Our API key stays on our servers and is never sent to browsers. We do not sell this data, and we do not offer betting or gambling of any kind. See the <a href="privacy.html">privacy policy</a>.</p>
+        </div>
+        <div class="panel">
+          <h3>Access and pricing</h3>
+          <p>Tacticians Arena is free for players. The first tournaments will run with the Tacticians Arena TFT community, starting with a closed beta of 32 to 64 invited players in January 2027.</p>
+          <p>For early access or questions, contact <a href="mailto:hello@tacticiansarena.net">hello@tacticiansarena.net</a>.</p>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="wrap">
-      <p>Tacticians Arena isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
-      <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></p>
+      <div class="footer-top">
+        <div class="footer-brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1.5 29 8v10.5c0 6-5.6 10.4-13 12-7.4-1.6-13-6-13-12V8z" fill="var(--primary)"/><path d="M16 4.6 26.2 9.7v8.8c0 4.6-4.3 8.2-10.2 9.6-5.9-1.4-10.2-5-10.2-9.6V9.7z" fill="var(--surface)"/><path d="m9.5 19.5 6.5-7 6.5 7" fill="none" stroke="var(--primary)" stroke-width="2.6"/><path d="m12.5 23 3.5-3.7 3.5 3.7" fill="none" stroke="var(--foreground)" stroke-width="2"/></svg><div><strong>Tacticians Arena</strong><small>Compete Beyond Ranked.</small></div></div>
+        <nav class="footer-nav"><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:hello@tacticiansarena.net">Contact</a></nav>
+      </div>
+      <p class="legal">Tacticians Arena isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
     </div>
   </footer>
 </body>
