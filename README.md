@@ -2,7 +2,8 @@
 
 Static product page for the Tacticians Arena tournament platform, served by GitHub Pages. It is the product URL for the Riot Developer Portal registration.
 
-- `index.html`: what the platform is and how it uses Riot Games data
+- `index.html`: sends visitors straight to the app at https://app.tacticiansarena.net (old `#preview` and `#how` links go to `about.html`)
+- `about.html`: what the platform is and how it uses Riot Games data
 - `privacy.html`: privacy policy
 - `terms.html`: terms of use
 
