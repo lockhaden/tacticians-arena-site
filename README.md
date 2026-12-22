@@ -20,3 +20,7 @@ The platform code lives in a separate private repository.
 When `style.css` changes, bump the `?v=` number in the three pages so browsers and Cloudflare fetch the new file.
 
 Styling matches the platform UI (`apps/web` in the main repo): same colour tokens, fonts, panels and button shapes. Fonts are self-hosted in `fonts/` (Barlow, Chakra Petch and Geist Mono, all SIL Open Font License) so the site loads nothing from Google.
+
+## Keep this repository public
+
+GitHub Pages serves the site from `main`. On a free GitHub plan, making this repository private takes tacticiansarena.net offline. After making it public again, check Settings > Pages (branch `main`, folder `/ (root)`, custom domain `tacticiansarena.net`). If no new publish starts, merge any change to `main`.
