@@ -7,6 +7,7 @@ Static product page for the Tacticians Arena tournament platform, served by GitH
 - `terms.html`: terms of use
 
 - `img/`: screens from the working platform (beta test accounts)
+- `img/og.png`: the picture shown when a link to the site is shared (1200 x 630; same file as `apps/web/app/opengraph-image.png` in the main repo). To change it, replace the file
 - `favicon.svg`: the platform logo mark (same file as the app icon)
 
 Riot checklist covered by the site: what the product does, user-flow previews, links to the privacy policy and terms, Riot's legal notice visible on every page, free for players, no betting, no alternative ranked rating.

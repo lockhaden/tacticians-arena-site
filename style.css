@@ -55,6 +55,8 @@ h3 { font-size: 18px; line-height: 1.3; font-weight: 600; }
 p { margin: 0; }
 a { color: var(--primary); text-underline-offset: 4px; text-decoration: none; transition: color 0.15s; }
 a:hover { text-decoration: underline; }
+/* Links inside text are underlined, so they don't depend on colour alone. */
+main p a, main li a { text-decoration: underline; }
 
 .wrap { width: 100%; max-width: 1152px; margin: 0 auto; padding: 0 24px; }
 .muted { color: var(--muted); }
@@ -123,7 +125,7 @@ a:hover { text-decoration: underline; }
 .steps .n { font: 500 14px/1 var(--font-mono); color: var(--primary); }
 .steps p, .features p { font-size: 14px; line-height: 1.65; color: var(--muted); }
 
-.features { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.features { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
 .features .panel { display: flex; flex-direction: column; gap: 8px; }
 
 .shots { display: grid; gap: 40px; }
@@ -132,7 +134,7 @@ a:hover { text-decoration: underline; }
 .shot figcaption { display: flex; gap: 14px; color: var(--muted); font-size: 15px; }
 .shot figcaption .n { font: 500 14px/1.7 var(--font-mono); color: var(--primary); flex: none; }
 
-.split { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.split { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
 .split .panel { display: flex; flex-direction: column; gap: 12px; }
 .split .panel p, .split .panel li { color: var(--muted); font-size: 15px; line-height: 1.65; }
 .split ul { margin: 0; padding-left: 18px; }
