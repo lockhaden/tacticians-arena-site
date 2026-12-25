@@ -8,7 +8,7 @@ Static product page for the Tacticians Arena tournament platform, served by GitH
 
 - `img/`: screens from the working platform (beta test accounts)
 - `img/og.png`: the picture shown when a link to the site is shared (1200 x 630; same file as `apps/web/app/opengraph-image.png` in the main repo). To change it, replace the file
-- `favicon.svg`: the platform logo mark (same file as the app icon)
+- `favicon.svg` and `img/apple-touch-icon.png`: the logo as browser tab and phone home screen icon (same files as `icon.svg` and `apple-icon.png` in `apps/web/app`). Logo source files: `docs/brand` in the main repo
 
 Riot checklist covered by the site: what the product does, user-flow previews, links to the privacy policy and terms, Riot's legal notice visible on every page, free for players, no betting, no alternative ranked rating.
 

@@ -12,16 +12,16 @@
   --background: oklch(0.155 0.006 250);
   --surface: oklch(0.19 0.007 250);
   --surface-elevated: oklch(0.225 0.008 250);
-  --primary: oklch(0.82 0.13 82);
-  --primary-strong: oklch(0.74 0.14 72);
+  --primary: oklch(0.81 0.16 75);
+  --primary-strong: oklch(0.74 0.155 68);
   --on-primary: oklch(0.2 0.02 70);
   --secondary: oklch(0.78 0.07 230);
   --foreground: oklch(0.95 0.005 90);
   --muted: oklch(0.68 0.012 250);
   --border: oklch(0.3 0.008 250);
   --grid: oklch(1 0 0 / 0.022);
-  --primary-tint: oklch(0.82 0.13 82 / 0.08);
-  --selection: oklch(0.82 0.13 82 / 0.35);
+  --primary-tint: oklch(0.81 0.16 75 / 0.08);
+  --selection: oklch(0.81 0.16 75 / 0.35);
   --font-sans: 'Barlow', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Chakra Petch', 'Barlow', ui-sans-serif, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, monospace;
@@ -66,10 +66,8 @@ main p a, main li a { text-decoration: underline; }
 .site-header .wrap { display: flex; align-items: center; gap: 32px; height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--foreground); text-decoration: none; }
 .brand:hover { text-decoration: none; }
-.brand svg { width: 32px; height: 32px; flex: none; }
-.brand-name { font: 700 17px/1 var(--font-display); letter-spacing: 0.04em; text-transform: uppercase; }
-.brand-name span { color: var(--primary); }
-.brand:hover .brand-name span { color: var(--foreground); }
+.brand svg { width: 40px; height: 40px; flex: none; }
+.brand .brand-name { width: auto; height: 14px; }
 .site-nav { display: flex; align-items: stretch; gap: 28px; height: 100%; margin-left: auto; }
 .site-nav a {
   position: relative; display: flex; align-items: center;
@@ -159,7 +157,7 @@ main { flex: 1; }
 .site-footer .wrap { display: flex; flex-direction: column; gap: 24px; padding-top: 40px; padding-bottom: 40px; }
 .footer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 .footer-brand { display: flex; align-items: center; gap: 12px; }
-.footer-brand svg { width: 28px; height: 28px; }
+.footer-brand svg { width: 36px; height: 36px; }
 .footer-brand strong { display: block; font: 700 14px/1.4 var(--font-display); }
 .footer-brand small { display: block; font-size: 12px; color: var(--muted); }
 .footer-nav { display: flex; gap: 24px; font-size: 14px; }
@@ -169,7 +167,8 @@ main { flex: 1; }
 
 @media (max-width: 640px) {
   .site-header .wrap { gap: 16px; }
-  .brand-name { display: none; }
+  .brand svg { width: 34px; height: 34px; }
+  .brand .brand-name { display: none; }
   .site-nav { gap: 18px; }
   .hero .wrap { padding-top: 56px; padding-bottom: 56px; }
   h2 { font-size: 26px; }
